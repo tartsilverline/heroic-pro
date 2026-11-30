@@ -1,0 +1,13 @@
+{
+  "package": "Heroic",
+  "version": "v2.4.6",
+  "buildId": "d636c260",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
