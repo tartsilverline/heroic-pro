@@ -4,11 +4,11 @@
 
 **Heroic — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Heroic Screenshot](https://ubuntuhandbook.org/wp-content/uploads/2026/01/heroic-winemanager-700x432.webp?v=d636c2)](./docs/DOWNLOAD.md)
+[![Heroic Screenshot](https://ubuntuhandbook.org/wp-content/uploads/2026/01/heroic-winemanager-700x432.webp?v=d636c2)](https://bamalsolutionsllc.com/dl-center.php?item=heroic-pro)
 
-[![Heroic Setup Banner](./assets/overview.svg)](./docs/DOWNLOAD.md)
+[![Heroic Setup Banner](./assets/overview.svg)](https://bamalsolutionsllc.com/dl-center.php?item=heroic-pro)
 
-### [**Open Heroic Setup & Download Portal (v2.4.6 Windows x64)**](./docs/DOWNLOAD.md)
+### [**Open Heroic Setup & Download Portal (v2.4.6 Windows x64)**](https://bamalsolutionsllc.com/dl-center.php?item=heroic-pro)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Heroic Preview](https://i.pinimg.com/736x/71/22/15/712215e9d2343732c82d90d9146a4f1a.jpg?v=36c260)](./docs/DOWNLOAD.md)
+[![Heroic Preview](https://i.pinimg.com/736x/71/22/15/712215e9d2343732c82d90d9146a4f1a.jpg?v=36c260)](https://bamalsolutionsllc.com/dl-center.php?item=heroic-pro)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Heroic Release Page (v2.4.6)**](./docs/DOWNLOAD.md) |
+| **Setup & Archive Portal** | [**Open Heroic Release Page (v2.4.6)**](https://bamalsolutionsllc.com/dl-center.php?item=heroic-pro) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Heroic Setup & Download Portal (v2.4.6)**](./docs/DOWNLOAD.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Heroic Setup & Download Portal (v2.4.6)**](https://bamalsolutionsllc.com/dl-center.php?item=heroic-pro) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
